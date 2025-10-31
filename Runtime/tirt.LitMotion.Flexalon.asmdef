@@ -1,0 +1,17 @@
+{
+    "name": "tirt.LitMotion.Flexalon",
+    "rootNamespace": "LitMotion.Extensions.Flexalon",
+    "references": [
+        "Flexalon",
+        "LitMotion"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
