@@ -1,3 +1,4 @@
+#if LITMOTION_ANIMATION
 using System;
 using Flexalon;
 using LitMotion.Adapters;
@@ -34,3 +35,4 @@ namespace LitMotion.Animation.Flexalon
     public sealed class FlexalonEulerAnglesShakeAnimation
         : FlexalonRotationAnimationBase<ShakeOptions, Vector3ShakeMotionAdapter> { }
 }
+#endif

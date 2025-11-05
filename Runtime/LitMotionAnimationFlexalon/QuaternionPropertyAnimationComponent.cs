@@ -1,3 +1,4 @@
+#if LITMOTION_ANIMATION
 using LitMotion.Animation;
 using UnityEngine;
 
@@ -13,3 +14,4 @@ namespace LitMotion.Adapters
         }
     }
 }
+#endif
