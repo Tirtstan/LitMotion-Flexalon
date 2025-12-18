@@ -12,6 +12,6 @@ namespace LitMotion.Extensions.Flexalon
         XY = X | Y,
         XZ = X | Z,
         YZ = Y | Z,
-        XYZ = X | Y | Z
+        XYZ = X | Y | Z,
     }
 }

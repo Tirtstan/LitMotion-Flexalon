@@ -1,6 +1,6 @@
 {
     "name": "com.tirt.litmotion-flexalon",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "displayName": "LitMotion-Flexalon",
     "description": "Provides LitMotion integration for Flexalon layouts, enabling smooth and performant animations & transitions within Flexalon's layout system.",
     "unity": "2021.3",
