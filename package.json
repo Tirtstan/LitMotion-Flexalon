@@ -1,24 +1,24 @@
 {
-    "name": "com.tirt.litmotion-flexalon",
-    "version": "1.1.0",
-    "displayName": "LitMotion-Flexalon",
-    "description": "Provides LitMotion integration for Flexalon layouts, enabling smooth and performant animations & transitions within Flexalon's layout system.",
-    "unity": "2021.3",
-    "unityRelease": "0f1",
-    "documentationUrl": "https://github.com/Tirtstan/LitMotion-Flexalon/blob/main/README.md",
-    "licensesUrl": "https://github.com/Tirtstan/LitMotion-Flexalon/blob/main/LICENSE.md",
-    "keywords": [
-        "litmotion",
-        "flexalon",
-        "layout",
-        "animation",
-        "transition",
-        "tweening",
-        "tween",
-        "ui"
-    ],
-    "author": {
-        "name": "Tirt",
-        "url": "https://github.com/Tirtstan"
-    }
+  "name": "com.tirt.litmotion-flexalon",
+  "version": "1.1.1",
+  "displayName": "LitMotion-Flexalon",
+  "description": "Provides LitMotion integration for Flexalon layouts, enabling smooth and performant animations & transitions within Flexalon's layout system.",
+  "unity": "2021.3",
+  "unityRelease": "0f1",
+  "documentationUrl": "https://github.com/Tirtstan/LitMotion-Flexalon/blob/main/README.md",
+  "licensesUrl": "https://github.com/Tirtstan/LitMotion-Flexalon/blob/main/LICENSE.md",
+  "keywords": [
+    "litmotion",
+    "flexalon",
+    "layout",
+    "animation",
+    "transition",
+    "tweening",
+    "tween",
+    "ui"
+  ],
+  "author": {
+    "name": "Tirt",
+    "url": "https://github.com/Tirtstan"
+  }
 }

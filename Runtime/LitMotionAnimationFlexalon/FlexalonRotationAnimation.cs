@@ -6,6 +6,7 @@ using UnityEngine;
 
 namespace LitMotion.Animation.Flexalon
 {
+    [Serializable]
     public abstract class FlexalonRotationAnimationBase<TOptions, TAdapter>
         : PropertyAnimationComponent<FlexalonObject, Vector3, TOptions, TAdapter>
         where TOptions : unmanaged, IMotionOptions
