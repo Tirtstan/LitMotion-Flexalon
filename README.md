@@ -61,7 +61,14 @@ LMotion.Create(0f, 100f, 1f)
 // Exclude axes from animation
 LMotion.Create(Vector3.zero, Vector3.one * 50f, 1f)
     .BindToFlexalonOffset(flexalonObject, Axis.Y | Axis.Z); // Only X animates
+
+// Punch and shake use the same binds: the start value is the rest position
+LMotion.Punch.Create(flexalonObject.Offset, new Vector3(30f, 0f, 0f), 0.4f)
+    .BindToFlexalonOffset(flexalonObject);
 ```
+
+> [!WARNING]
+> Flexalon counts `Scale` toward an object's layout size. Animating the scale of a child inside a layout also moves its siblings. To pulse a child without reflowing the layout, animate a nested visual object or the layout root instead.
 
 ### LitMotion Animation Components
 
